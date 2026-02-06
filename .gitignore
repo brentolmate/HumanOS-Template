@@ -1,0 +1,46 @@
+# Personal content (Obsidian sync only — not tracked in git)
+# Uncomment domains you want to exclude from git:
+# @*/incubating/
+# @*/shipped/
+
+# Capture bucket (personal content)
+INCOMING/
+
+# Private notes
+SYSTEM/10-Notes/
+
+# Sensitive files
+*credentials*
+*secrets*
+*.env
+
+# Large generated files (music/audio)
+*.mp3
+*.wav
+*.flac
+*.aac
+*.m4a
+*.ogg
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Obsidian (plugins, themes, workspace — reinstallable)
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Node.js / Web projects (dependencies, build artifacts)
+node_modules/
+dist/
+build/
+*.log
+package-lock.json
