@@ -3,8 +3,9 @@
 # @*/incubating/
 # @*/shipped/
 
-# Capture bucket (personal content)
-INCOMING/
+# Capture bucket (personal content — keep structure, ignore content)
+INCOMING/*
+!INCOMING/.gitkeep
 
 # Private notes
 SYSTEM/10-Notes/
@@ -41,6 +42,8 @@ Thumbs.db
 # Node.js / Web projects (dependencies, build artifacts)
 node_modules/
 dist/
+# Ignore build output dirs but not SYSTEM/Logs/Build/
 build/
+!SYSTEM/Logs/Build/
 *.log
 package-lock.json
